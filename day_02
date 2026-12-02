@@ -1,0 +1,22 @@
+revised recursion topics
+  
+ 1. Forward recursion
+First do the work, then make the recursive call. // print and then recursive call
+System.out.println(n);
+fun(n - 1);
+
+Output for fun(3):
+3
+2
+1
+
+
+2. Backward recursion
+First make the recursive call, then do the work while returning.  // do the recursive call and then print
+fun(n - 1);
+System.out.println(n);
+
+Output:
+1
+2
+3
